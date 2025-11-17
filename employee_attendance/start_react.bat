@@ -1,0 +1,6 @@
+@echo off
+cd /d "C:\Users\srela\Desktop\wG\employee_attendance"
+echo Starting React Development Server...
+echo This will open a new window...
+powershell -ExecutionPolicy Bypass -Command "npm start"
+pause
